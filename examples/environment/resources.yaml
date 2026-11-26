@@ -1,0 +1,5 @@
+version: "1.0"
+label: "SYNTHETIC EXAMPLE resources; no external services"
+model_provider: null
+external_network: false
+heuristic_fallback: "explicit low-precision degradation only"

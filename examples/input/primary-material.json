@@ -1,0 +1,24 @@
+{
+  "source_id": "S1",
+  "synthetic_example": true,
+  "collection_note": "Primary root metadata applies only to S1.",
+  "collection": "Fabricated Methods Collection A",
+  "paragraphs": [
+    {
+      "paragraph_id": "s1p1",
+      "text": "SYNTHETIC EXAMPLE. Researcher AdaExample introduces the method AlphaScan for the task FoamSorting. AlphaScan is also called AS."
+    },
+    {
+      "paragraph_id": "s1p2",
+      "text": "SYNTHETIC EXAMPLE. The material BlueFoam (BF) is studied. AlphaScan uses BlueFoam. AlphaScan measures the metric PurityScore on BlueFoam."
+    },
+    {
+      "paragraph_id": "s1p3",
+      "text": "SYNTHETIC EXAMPLE. The baseline method BaseScan is used only as a comparator. AlphaScan compares BaseScan on PurityScore. Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92."
+    },
+    {
+      "paragraph_id": "s1p4",
+      "text": "SYNTHETIC EXAMPLE. Under dry conditions, AlphaScan achieves 92 on PurityScore. We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting."
+    }
+  ]
+}

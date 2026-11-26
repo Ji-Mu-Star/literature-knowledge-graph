@@ -1,0 +1,334 @@
+{
+  "added": {
+    "edges": [
+      {
+        "incoming_edge_id": "R0007",
+        "new_edge_id": "R0007"
+      },
+      {
+        "incoming_edge_id": "R0008",
+        "new_edge_id": "R0008"
+      },
+      {
+        "incoming_edge_id": "R0009",
+        "new_edge_id": "R0009"
+      },
+      {
+        "incoming_edge_id": "R0010",
+        "new_edge_id": "R0010"
+      },
+      {
+        "incoming_edge_id": "R0011",
+        "new_edge_id": "R0011"
+      },
+      {
+        "incoming_edge_id": "R0012",
+        "new_edge_id": "R0012"
+      }
+    ],
+    "nodes": [
+      {
+        "incoming_node_id": "E0008",
+        "new_node_id": "E0008",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0009",
+        "new_node_id": "E0009",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0010",
+        "new_node_id": "E0010",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0011",
+        "new_node_id": "E0011",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0012",
+        "new_node_id": "E0012",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0013",
+        "new_node_id": "E0013",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      },
+      {
+        "incoming_node_id": "E0014",
+        "new_node_id": "E0014",
+        "reason": "new_instance_or_cross_source_kept_separate"
+      }
+    ]
+  },
+  "adjudication": null,
+  "base_case_id": "synthetic-two-paper-evidence-v1",
+  "conflict": [
+    {
+      "adjudicated": false,
+      "conditions": [
+        {
+          "condition": null,
+          "edge_id": "R0006",
+          "outcome": null
+        },
+        {
+          "condition": null,
+          "edge_id": "R0012",
+          "outcome": null
+        }
+      ],
+      "conflict_id": "C0001",
+      "edge_ids": [
+        "R0006",
+        "R0012"
+      ],
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "source_id": "S1"
+        },
+        {
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "source_id": "S2"
+        }
+      ],
+      "from_concept": "alphascan",
+      "reason": "supports and contradicts relations occur for the same normalized concept pair",
+      "resolution": null,
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "to_concept": "stablesorting"
+    }
+  ],
+  "conflicted": [
+    {
+      "adjudicated": false,
+      "conditions": [
+        {
+          "condition": null,
+          "edge_id": "R0006",
+          "outcome": null
+        },
+        {
+          "condition": null,
+          "edge_id": "R0012",
+          "outcome": null
+        }
+      ],
+      "conflict_id": "C0001",
+      "edge_ids": [
+        "R0006",
+        "R0012"
+      ],
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "source_id": "S1"
+        },
+        {
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "source_id": "S2"
+        }
+      ],
+      "from_concept": "alphascan",
+      "reason": "supports and contradicts relations occur for the same normalized concept pair",
+      "resolution": null,
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "to_concept": "stablesorting"
+    }
+  ],
+  "conflicts": [
+    {
+      "adjudicated": false,
+      "conditions": [
+        {
+          "condition": null,
+          "edge_id": "R0006",
+          "outcome": null
+        },
+        {
+          "condition": null,
+          "edge_id": "R0012",
+          "outcome": null
+        }
+      ],
+      "conflict_id": "C0001",
+      "edge_ids": [
+        "R0006",
+        "R0012"
+      ],
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "source_id": "S1"
+        },
+        {
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "source_id": "S2"
+        }
+      ],
+      "from_concept": "alphascan",
+      "reason": "supports and contradicts relations occur for the same normalized concept pair",
+      "resolution": null,
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "to_concept": "stablesorting"
+    }
+  ],
+  "counts": {
+    "added": 13,
+    "conflicted": 1,
+    "merged": 0,
+    "unchanged": 13
+  },
+  "id_allocation": {
+    "max_base_E_number": 7,
+    "new_node_ids": [
+      "E0008",
+      "E0009",
+      "E0010",
+      "E0011",
+      "E0012",
+      "E0013",
+      "E0014"
+    ],
+    "next_E_number": 15,
+    "retired_ids_not_reused": true
+  },
+  "incoming_case_id": "synthetic-two-paper-evidence-v1",
+  "kept_separate": [
+    {
+      "base_node_id": "E0004",
+      "incoming_node_id": "E0009",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    },
+    {
+      "base_node_id": "E0002",
+      "incoming_node_id": "E0010",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    },
+    {
+      "base_node_id": "E0003",
+      "incoming_node_id": "E0011",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    },
+    {
+      "base_node_id": "E0005",
+      "incoming_node_id": "E0012",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    },
+    {
+      "base_node_id": "E0006",
+      "incoming_node_id": "E0013",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    },
+    {
+      "base_node_id": "E0007",
+      "incoming_node_id": "E0014",
+      "reason": "cross_source_terminology_match_is_not_identity"
+    }
+  ],
+  "merge": [],
+  "merged": [],
+  "mode": "demo",
+  "node_id_map": {
+    "E0008": "E0008",
+    "E0009": "E0009",
+    "E0010": "E0010",
+    "E0011": "E0011",
+    "E0012": "E0012",
+    "E0013": "E0013",
+    "E0014": "E0014"
+  },
+  "schema_version": "1.0",
+  "unchanged": {
+    "edges": [
+      {
+        "existing_edge_id": "R0001",
+        "id_preserved": true
+      },
+      {
+        "existing_edge_id": "R0002",
+        "id_preserved": true
+      },
+      {
+        "existing_edge_id": "R0003",
+        "id_preserved": true
+      },
+      {
+        "existing_edge_id": "R0004",
+        "id_preserved": true
+      },
+      {
+        "existing_edge_id": "R0005",
+        "id_preserved": true
+      },
+      {
+        "existing_edge_id": "R0006",
+        "id_preserved": true
+      }
+    ],
+    "nodes": [
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0001"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0002"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0003"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0004"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0005"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0006"
+      },
+      {
+        "content_changed": false,
+        "id_preserved": true,
+        "node_id": "E0007"
+      }
+    ]
+  },
+  "validation": {
+    "base_node_ids_preserved": true,
+    "errors": [],
+    "quote_checks": "checked",
+    "status": "complete",
+    "updated_edge_count": 12,
+    "updated_node_count": 14
+  }
+}

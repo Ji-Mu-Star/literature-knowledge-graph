@@ -1,0 +1,1372 @@
+{
+  "alias_records": [
+    {
+      "alias": "AS",
+      "alias_of": "E0002",
+      "canonical_name": "AlphaScan",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "alias": "BF",
+      "alias_of": "E0004",
+      "canonical_name": "BlueFoam",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "alias": "BF",
+      "alias_of": "E0009",
+      "canonical_name": "BlueFoam",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "alias": "AS",
+      "alias_of": "E0010",
+      "canonical_name": "AlphaScan",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "case_id": "synthetic-two-paper-evidence-v1",
+  "conflicts": [
+    {
+      "adjudicated": false,
+      "conditions": [
+        {
+          "condition": null,
+          "edge_id": "R0006",
+          "outcome": null
+        },
+        {
+          "condition": null,
+          "edge_id": "R0012",
+          "outcome": null
+        }
+      ],
+      "conflict_id": "C0001",
+      "edge_ids": [
+        "R0006",
+        "R0012"
+      ],
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "source_id": "S1"
+        },
+        {
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "source_id": "S2"
+        }
+      ],
+      "from_concept": "alphascan",
+      "reason": "supports and contradicts relations occur for the same normalized concept pair",
+      "resolution": null,
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "to_concept": "stablesorting"
+    }
+  ],
+  "edges": [
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0001",
+      "evidence": [
+        {
+          "paragraph_id": "s1p2",
+          "quote": "AlphaScan uses BlueFoam.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": null,
+      "paragraph_id": "s1p2",
+      "quote": "AlphaScan uses BlueFoam.",
+      "source_id": "S1",
+      "to": "E0004",
+      "type": "uses"
+    },
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0002",
+      "evidence": [
+        {
+          "paragraph_id": "s1p2",
+          "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": null,
+      "paragraph_id": "s1p2",
+      "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+      "source_id": "S1",
+      "to": "E0005",
+      "type": "measures"
+    },
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0003",
+      "evidence": [
+        {
+          "paragraph_id": "s1p3",
+          "quote": "AlphaScan compares BaseScan on PurityScore.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": null,
+      "paragraph_id": "s1p3",
+      "quote": "AlphaScan compares BaseScan on PurityScore.",
+      "source_id": "S1",
+      "to": "E0006",
+      "type": "compares"
+    },
+    {
+      "attribution": "unknown",
+      "condition": "Under dry conditions",
+      "direction": "directed",
+      "edge_id": "R0004",
+      "evidence": [
+        {
+          "paragraph_id": "s1p3",
+          "quote": "Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": "92",
+      "paragraph_id": "s1p3",
+      "quote": "Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92.",
+      "source_id": "S1",
+      "to": "E0006",
+      "type": "outperforms"
+    },
+    {
+      "attribution": "unknown",
+      "condition": "Under dry conditions",
+      "direction": "directed",
+      "edge_id": "R0005",
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "Under dry conditions, AlphaScan achieves 92 on PurityScore.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": "92",
+      "paragraph_id": "s1p4",
+      "quote": "Under dry conditions, AlphaScan achieves 92 on PurityScore.",
+      "source_id": "S1",
+      "to": "E0005",
+      "type": "achieves"
+    },
+    {
+      "attribution": "author_claim",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0006",
+      "evidence": [
+        {
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "source_id": "S1"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0002",
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0007",
+      "type": "supports"
+    },
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0007",
+      "evidence": [
+        {
+          "paragraph_id": "s2p2",
+          "quote": "AlphaScan uses BlueFoam.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": null,
+      "paragraph_id": "s2p2",
+      "quote": "AlphaScan uses BlueFoam.",
+      "source_id": "S2",
+      "to": "E0009",
+      "type": "uses"
+    },
+    {
+      "attribution": "unknown",
+      "condition": "Under humid conditions",
+      "direction": "directed",
+      "edge_id": "R0008",
+      "evidence": [
+        {
+          "paragraph_id": "s2p2",
+          "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": null,
+      "paragraph_id": "s2p2",
+      "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.",
+      "source_id": "S2",
+      "to": "E0012",
+      "type": "measures"
+    },
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0009",
+      "evidence": [
+        {
+          "paragraph_id": "s2p3",
+          "quote": "AlphaScan compares BaseScan on PurityScore.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": null,
+      "paragraph_id": "s2p3",
+      "quote": "AlphaScan compares BaseScan on PurityScore.",
+      "source_id": "S2",
+      "to": "E0013",
+      "type": "compares"
+    },
+    {
+      "attribution": "unknown",
+      "condition": "Under humid conditions",
+      "direction": "directed",
+      "edge_id": "R0010",
+      "evidence": [
+        {
+          "paragraph_id": "s2p3",
+          "quote": "Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": "84",
+      "paragraph_id": "s2p3",
+      "quote": "Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84.",
+      "source_id": "S2",
+      "to": "E0013",
+      "type": "outperforms"
+    },
+    {
+      "attribution": "unknown",
+      "condition": "Under humid conditions",
+      "direction": "directed",
+      "edge_id": "R0011",
+      "evidence": [
+        {
+          "paragraph_id": "s2p4",
+          "quote": "Under humid conditions, AlphaScan achieves 84 on PurityScore.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": "84",
+      "paragraph_id": "s2p4",
+      "quote": "Under humid conditions, AlphaScan achieves 84 on PurityScore.",
+      "source_id": "S2",
+      "to": "E0012",
+      "type": "achieves"
+    },
+    {
+      "attribution": "unknown",
+      "condition": null,
+      "direction": "directed",
+      "edge_id": "R0012",
+      "evidence": [
+        {
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "from": "E0010",
+      "outcome": null,
+      "paragraph_id": "s2p4",
+      "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+      "source_id": "S2",
+      "to": "E0014",
+      "type": "contradicts"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0001",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0001",
+      "evidence": [
+        {
+          "node_id": "E0002",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0010",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0002",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0010",
+      "type": "same_concept"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0002",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0002",
+      "evidence": [
+        {
+          "node_id": "E0003",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0011",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0003",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0011",
+      "type": "same_concept"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0003",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0003",
+      "evidence": [
+        {
+          "node_id": "E0004",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0009",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0004",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0009",
+      "type": "same_concept"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0004",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0004",
+      "evidence": [
+        {
+          "node_id": "E0005",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0012",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0005",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0012",
+      "type": "same_concept"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0005",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0005",
+      "evidence": [
+        {
+          "node_id": "E0006",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0013",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0006",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0013",
+      "type": "same_concept"
+    },
+    {
+      "alignment_note": "terminology_match_only; identity_not_asserted",
+      "candidate_id": "A0006",
+      "condition": null,
+      "direction": "undirected",
+      "edge_id": "SC0006",
+      "evidence": [
+        {
+          "node_id": "E0007",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S1"
+        },
+        {
+          "node_id": "E0014",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "role": "terminology_match",
+          "source_id": "S2"
+        }
+      ],
+      "evidence_strength": "qualified",
+      "from": "E0007",
+      "identity_merge": false,
+      "outcome": null,
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "to": "E0014",
+      "type": "same_concept"
+    }
+  ],
+  "merge_log": [
+    {
+      "basis_evidence": [
+        {
+          "attribution": "author_claim",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "raw_entity_id": "E0007",
+          "source_id": "S1",
+          "surface": "StableSorting"
+        }
+      ],
+      "basis_paragraph": "s1p4",
+      "basis_quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0007",
+      "merged_ids": [
+        "E0014"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    },
+    {
+      "basis_evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0002",
+          "source_id": "S1",
+          "surface": "AlphaScan"
+        }
+      ],
+      "basis_paragraph": "s1p1",
+      "basis_quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0002",
+      "merged_ids": [
+        "E0010"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    },
+    {
+      "basis_evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0003",
+          "source_id": "S1",
+          "surface": "FoamSorting"
+        }
+      ],
+      "basis_paragraph": "s1p1",
+      "basis_quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0003",
+      "merged_ids": [
+        "E0011"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    },
+    {
+      "basis_evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+          "raw_entity_id": "E0005",
+          "source_id": "S1",
+          "surface": "PurityScore"
+        }
+      ],
+      "basis_paragraph": "s1p2",
+      "basis_quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0005",
+      "merged_ids": [
+        "E0012"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    },
+    {
+      "basis_evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "The material BlueFoam (BF) is studied.",
+          "raw_entity_id": "E0004",
+          "source_id": "S1",
+          "surface": "BlueFoam"
+        }
+      ],
+      "basis_paragraph": "s1p2",
+      "basis_quote": "The material BlueFoam (BF) is studied.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0004",
+      "merged_ids": [
+        "E0009"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    },
+    {
+      "basis_evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p3",
+          "quote": "The baseline method BaseScan is used only as a comparator.",
+          "raw_entity_id": "E0006",
+          "source_id": "S1",
+          "surface": "BaseScan"
+        }
+      ],
+      "basis_paragraph": "s1p3",
+      "basis_quote": "The baseline method BaseScan is used only as a comparator.",
+      "basis_source_id": "S1",
+      "decision": "kept_separate",
+      "kept_id": "E0006",
+      "merged_ids": [
+        "E0013"
+      ],
+      "reason": "Cross-source terminology match is not instance identity."
+    }
+  ],
+  "metadata": {
+    "extraction_mode": "heuristic",
+    "location_scheme": "JATS paragraph_id",
+    "pipeline_version": "1.0",
+    "relation_mode": "heuristic",
+    "status": "partial"
+  },
+  "nodes": [
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "AdaExample",
+      "entity_id": "E0001",
+      "entity_type": "researcher",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0001",
+          "source_id": "S1",
+          "surface": "AdaExample"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0001",
+      "normalized_name": "AdaExample",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0001",
+          "source_id": "S1",
+          "surface": "AdaExample"
+        }
+      ],
+      "paragraph_id": "s1p1",
+      "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "AdaExample",
+      "type": "researcher"
+    },
+    {
+      "alias_of": null,
+      "aliases": [
+        "AS"
+      ],
+      "attribution": "unknown",
+      "canonical_name": "AlphaScan",
+      "entity_id": "E0002",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0002",
+          "source_id": "S1",
+          "surface": "AlphaScan"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0002",
+      "normalized_name": "AlphaScan",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0002",
+          "source_id": "S1",
+          "surface": "AlphaScan"
+        }
+      ],
+      "paragraph_id": "s1p1",
+      "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "AlphaScan",
+      "type": "method"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "FoamSorting",
+      "entity_id": "E0003",
+      "entity_type": "task",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0003",
+          "source_id": "S1",
+          "surface": "FoamSorting"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0003",
+      "normalized_name": "FoamSorting",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p1",
+          "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+          "raw_entity_id": "E0003",
+          "source_id": "S1",
+          "surface": "FoamSorting"
+        }
+      ],
+      "paragraph_id": "s1p1",
+      "quote": "Researcher AdaExample introduces the method AlphaScan for the task FoamSorting.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "FoamSorting",
+      "type": "task"
+    },
+    {
+      "alias_of": null,
+      "aliases": [
+        "BF"
+      ],
+      "attribution": "unknown",
+      "canonical_name": "BlueFoam",
+      "entity_id": "E0004",
+      "entity_type": "material",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "The material BlueFoam (BF) is studied.",
+          "raw_entity_id": "E0004",
+          "source_id": "S1",
+          "surface": "BlueFoam"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0004",
+      "normalized_name": "BlueFoam",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "The material BlueFoam (BF) is studied.",
+          "raw_entity_id": "E0004",
+          "source_id": "S1",
+          "surface": "BlueFoam"
+        }
+      ],
+      "paragraph_id": "s1p2",
+      "quote": "The material BlueFoam (BF) is studied.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "BlueFoam",
+      "type": "material"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "PurityScore",
+      "entity_id": "E0005",
+      "entity_type": "metric",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+          "raw_entity_id": "E0005",
+          "source_id": "S1",
+          "surface": "PurityScore"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0005",
+      "normalized_name": "PurityScore",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p2",
+          "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+          "raw_entity_id": "E0005",
+          "source_id": "S1",
+          "surface": "PurityScore"
+        }
+      ],
+      "paragraph_id": "s1p2",
+      "quote": "AlphaScan measures the metric PurityScore on BlueFoam.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "PurityScore",
+      "type": "metric"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "BaseScan",
+      "entity_id": "E0006",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p3",
+          "quote": "The baseline method BaseScan is used only as a comparator.",
+          "raw_entity_id": "E0006",
+          "source_id": "S1",
+          "surface": "BaseScan"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0006",
+      "normalized_name": "BaseScan",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p3",
+          "quote": "The baseline method BaseScan is used only as a comparator.",
+          "raw_entity_id": "E0006",
+          "source_id": "S1",
+          "surface": "BaseScan"
+        }
+      ],
+      "paragraph_id": "s1p3",
+      "quote": "The baseline method BaseScan is used only as a comparator.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "BaseScan",
+      "type": "method"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "author_claim",
+      "canonical_name": "StableSorting",
+      "entity_id": "E0007",
+      "entity_type": "conclusion",
+      "evidence": [
+        {
+          "attribution": "author_claim",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "raw_entity_id": "E0007",
+          "source_id": "S1",
+          "surface": "StableSorting"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0007",
+      "normalized_name": "StableSorting",
+      "occurrences": [
+        {
+          "attribution": "author_claim",
+          "evidence_strength": "direct",
+          "paragraph_id": "s1p4",
+          "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+          "raw_entity_id": "E0007",
+          "source_id": "S1",
+          "surface": "StableSorting"
+        }
+      ],
+      "paragraph_id": "s1p4",
+      "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.",
+      "source_id": "S1",
+      "source_ids": [
+        "S1"
+      ],
+      "surface_form": "StableSorting",
+      "type": "conclusion"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "BeaExample",
+      "entity_id": "E0008",
+      "entity_type": "researcher",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0008",
+          "source_id": "S2",
+          "surface": "BeaExample"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0008",
+      "normalized_name": "BeaExample",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0008",
+          "source_id": "S2",
+          "surface": "BeaExample"
+        }
+      ],
+      "paragraph_id": "s2p1",
+      "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "BeaExample",
+      "type": "researcher"
+    },
+    {
+      "alias_of": null,
+      "aliases": [
+        "BF"
+      ],
+      "attribution": "unknown",
+      "canonical_name": "BlueFoam",
+      "entity_id": "E0009",
+      "entity_type": "material",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "The material BlueFoam (BF) is evaluated.",
+          "raw_entity_id": "E0009",
+          "source_id": "S2",
+          "surface": "BlueFoam"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0009",
+      "normalized_name": "BlueFoam",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "The material BlueFoam (BF) is evaluated.",
+          "raw_entity_id": "E0009",
+          "source_id": "S2",
+          "surface": "BlueFoam"
+        }
+      ],
+      "paragraph_id": "s2p1",
+      "quote": "The material BlueFoam (BF) is evaluated.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "BlueFoam",
+      "type": "material"
+    },
+    {
+      "alias_of": null,
+      "aliases": [
+        "AS"
+      ],
+      "attribution": "unknown",
+      "canonical_name": "AlphaScan",
+      "entity_id": "E0010",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0010",
+          "source_id": "S2",
+          "surface": "AlphaScan"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0010",
+      "normalized_name": "AlphaScan",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0010",
+          "source_id": "S2",
+          "surface": "AlphaScan"
+        }
+      ],
+      "paragraph_id": "s2p1",
+      "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "AlphaScan",
+      "type": "method"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "FoamSorting",
+      "entity_id": "E0011",
+      "entity_type": "task",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0011",
+          "source_id": "S2",
+          "surface": "FoamSorting"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0011",
+      "normalized_name": "FoamSorting",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p1",
+          "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+          "raw_entity_id": "E0011",
+          "source_id": "S2",
+          "surface": "FoamSorting"
+        }
+      ],
+      "paragraph_id": "s2p1",
+      "quote": "Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "FoamSorting",
+      "type": "task"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "PurityScore",
+      "entity_id": "E0012",
+      "entity_type": "metric",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p2",
+          "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.",
+          "raw_entity_id": "E0012",
+          "source_id": "S2",
+          "surface": "PurityScore"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0012",
+      "normalized_name": "PurityScore",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p2",
+          "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.",
+          "raw_entity_id": "E0012",
+          "source_id": "S2",
+          "surface": "PurityScore"
+        }
+      ],
+      "paragraph_id": "s2p2",
+      "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "PurityScore",
+      "type": "metric"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "BaseScan",
+      "entity_id": "E0013",
+      "entity_type": "method",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p3",
+          "quote": "The baseline method BaseScan is used only as a comparator.",
+          "raw_entity_id": "E0013",
+          "source_id": "S2",
+          "surface": "BaseScan"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0013",
+      "normalized_name": "BaseScan",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p3",
+          "quote": "The baseline method BaseScan is used only as a comparator.",
+          "raw_entity_id": "E0013",
+          "source_id": "S2",
+          "surface": "BaseScan"
+        }
+      ],
+      "paragraph_id": "s2p3",
+      "quote": "The baseline method BaseScan is used only as a comparator.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "BaseScan",
+      "type": "method"
+    },
+    {
+      "alias_of": null,
+      "aliases": [],
+      "attribution": "unknown",
+      "canonical_name": "StableSorting",
+      "entity_id": "E0014",
+      "entity_type": "conclusion",
+      "evidence": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "raw_entity_id": "E0014",
+          "source_id": "S2",
+          "surface": "StableSorting"
+        }
+      ],
+      "evidence_strength": "direct",
+      "extraction_method": "heuristic",
+      "merged_ids": [],
+      "node_id": "E0014",
+      "normalized_name": "StableSorting",
+      "occurrences": [
+        {
+          "attribution": "unknown",
+          "evidence_strength": "direct",
+          "paragraph_id": "s2p4",
+          "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+          "raw_entity_id": "E0014",
+          "source_id": "S2",
+          "surface": "StableSorting"
+        }
+      ],
+      "paragraph_id": "s2p4",
+      "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.",
+      "source_id": "S2",
+      "source_ids": [
+        "S2"
+      ],
+      "surface_form": "StableSorting",
+      "type": "conclusion"
+    }
+  ],
+  "provenance": {
+    "case_id": "synthetic-two-paper-evidence-v1",
+    "inputs": {
+      "case.json": "sha256:bd4fcb762fa2501dc6416a4f71793516cfb073e971754294f386bb2dae9e8cde",
+      "corpus-manifest.json": "sha256:349a1b39636180ffa642b9e351c08705935b2224b45c5210f790455956aa433d",
+      "material.json": "sha256:1c0141e21c8d3f34044f677be9c945d7a747085cbaad172e6d8c45301a2c9f25",
+      "primary-material.json": "sha256:e26511f59f83fabe5e017a6efb3ffd4e6ecb89e070cf61f7d475aa48dbe10b07",
+      "secondary-material.json": "sha256:9104265e6815d6dabc05b343579ba0f809be521f922af1cb377e4da536b3ca27",
+      "secondary-publisher.xml": "sha256:d57671900f6a8cfb134970a9620905741f9d806fa0d56e146dc884ad0eb47cc5",
+      "task.md": "sha256:869de65abb04b517074958bec5d232831450348acc447abc5a9b0a9b77293e6b"
+    },
+    "location_scheme": "JATS paragraph_id",
+    "metadata_authority": "corpus-manifest.json",
+    "missing_inputs": [],
+    "papers": [
+      {
+        "authors": [
+          "Synthetic Author A"
+        ],
+        "doi": null,
+        "hash": "sha256:e26511f59f83fabe5e017a6efb3ffd4e6ecb89e070cf61f7d475aa48dbe10b07",
+        "license": "CC0-1.0",
+        "source_id": "S1",
+        "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection A"
+      },
+      {
+        "authors": [
+          "Synthetic Author B"
+        ],
+        "doi": null,
+        "hash": "sha256:9104265e6815d6dabc05b343579ba0f809be521f922af1cb377e4da536b3ca27",
+        "license": "CC0-1.0",
+        "source_id": "S2",
+        "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection B"
+      }
+    ],
+    "primary_root_scope": "S1",
+    "resources": {
+      "filename": "resources.yaml",
+      "hash": "sha256:330a3c584924805d9b2bfe4de577b908e453af25000cb42f456e6bb847fd26d0"
+    },
+    "secondary_root_scope": "S2",
+    "sources": [
+      {
+        "authors": [
+          "Synthetic Author A"
+        ],
+        "doi": null,
+        "doi_status": "not_provided",
+        "hash": "sha256:e26511f59f83fabe5e017a6efb3ffd4e6ecb89e070cf61f7d475aa48dbe10b07",
+        "hash_scope": "primary-material.json file bytes",
+        "license": "CC0-1.0",
+        "root_metadata": {
+          "collection": "Fabricated Methods Collection A",
+          "collection_note": "Primary root metadata applies only to S1.",
+          "metadata_scope": "only_S1",
+          "synthetic_example": true
+        },
+        "source_id": "S1",
+        "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection A"
+      },
+      {
+        "authors": [
+          "Synthetic Author B"
+        ],
+        "doi": null,
+        "doi_status": "not_provided",
+        "hash": "sha256:9104265e6815d6dabc05b343579ba0f809be521f922af1cb377e4da536b3ca27",
+        "hash_scope": "secondary-material.json file bytes",
+        "license": "CC0-1.0",
+        "root_metadata": {
+          "collection": "Fabricated Evaluation Collection B",
+          "collection_note": "Secondary root metadata applies only to S2; no S1 root metadata is reused.",
+          "metadata_scope": "only_S2",
+          "synthetic_example": true
+        },
+        "source_id": "S2",
+        "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection B"
+      }
+    ]
+  },
+  "synthetic": true
+}

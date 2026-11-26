@@ -1,0 +1,24 @@
+{
+  "source_id": "S2",
+  "synthetic_example": true,
+  "collection_note": "Secondary root metadata applies only to S2; no S1 root metadata is reused.",
+  "collection": "Fabricated Evaluation Collection B",
+  "paragraphs": [
+    {
+      "paragraph_id": "s2p1",
+      "text": "SYNTHETIC EXAMPLE. Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting. The material BlueFoam (BF) is evaluated."
+    },
+    {
+      "paragraph_id": "s2p2",
+      "text": "SYNTHETIC EXAMPLE. AlphaScan uses BlueFoam. Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam."
+    },
+    {
+      "paragraph_id": "s2p3",
+      "text": "SYNTHETIC EXAMPLE. The baseline method BaseScan is the comparator. AlphaScan compares BaseScan on PurityScore. Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84."
+    },
+    {
+      "paragraph_id": "s2p4",
+      "text": "SYNTHETIC EXAMPLE. Under humid conditions, AlphaScan achieves 84 on PurityScore. In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="node_name" for="node" attr.name="canonical_name" attr.type="string" />
+  <key id="node_type" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="node_aliases" for="node" attr.name="aliases_json" attr.type="string" />
+  <key id="node_sources" for="node" attr.name="source_ids_json" attr.type="string" />
+  <key id="edge_type" for="edge" attr.name="type" attr.type="string" />
+  <key id="edge_direction" for="edge" attr.name="direction" attr.type="string" />
+  <key id="edge_condition" for="edge" attr.name="condition" attr.type="string" />
+  <key id="edge_outcome" for="edge" attr.name="outcome" attr.type="string" />
+  <key id="edge_quote" for="edge" attr.name="quote" attr.type="string" />
+  <key id="edge_strength" for="edge" attr.name="evidence_strength" attr.type="string" />
+  <key id="edge_evidence" for="edge" attr.name="evidence_json" attr.type="string" />
+  <graph id="evidence_graph" edgedefault="directed">
+    <node id="E0001">
+      <data key="node_name">AdaExample</data>
+      <data key="node_type">researcher</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0002">
+      <data key="node_name">AlphaScan</data>
+      <data key="node_type">method</data>
+      <data key="node_aliases">["AS"]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0003">
+      <data key="node_name">FoamSorting</data>
+      <data key="node_type">task</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0004">
+      <data key="node_name">BlueFoam</data>
+      <data key="node_type">material</data>
+      <data key="node_aliases">["BF"]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0005">
+      <data key="node_name">PurityScore</data>
+      <data key="node_type">metric</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0006">
+      <data key="node_name">BaseScan</data>
+      <data key="node_type">method</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0007">
+      <data key="node_name">StableSorting</data>
+      <data key="node_type">conclusion</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S1"]</data>
+    </node>
+    <node id="E0008">
+      <data key="node_name">BeaExample</data>
+      <data key="node_type">researcher</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0009">
+      <data key="node_name">BlueFoam</data>
+      <data key="node_type">material</data>
+      <data key="node_aliases">["BF"]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0010">
+      <data key="node_name">AlphaScan</data>
+      <data key="node_type">method</data>
+      <data key="node_aliases">["AS"]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0011">
+      <data key="node_name">FoamSorting</data>
+      <data key="node_type">task</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0012">
+      <data key="node_name">PurityScore</data>
+      <data key="node_type">metric</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0013">
+      <data key="node_name">BaseScan</data>
+      <data key="node_type">method</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <node id="E0014">
+      <data key="node_name">StableSorting</data>
+      <data key="node_type">conclusion</data>
+      <data key="node_aliases">[]</data>
+      <data key="node_sources">["S2"]</data>
+    </node>
+    <edge id="R0001" source="E0002" target="E0004">
+      <data key="edge_type">uses</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">AlphaScan uses BlueFoam.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p2", "quote": "AlphaScan uses BlueFoam.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0002" source="E0002" target="E0005">
+      <data key="edge_type">measures</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">AlphaScan measures the metric PurityScore on BlueFoam.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p2", "quote": "AlphaScan measures the metric PurityScore on BlueFoam.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0003" source="E0002" target="E0006">
+      <data key="edge_type">compares</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">AlphaScan compares BaseScan on PurityScore.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p3", "quote": "AlphaScan compares BaseScan on PurityScore.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0004" source="E0002" target="E0006">
+      <data key="edge_type">outperforms</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition">Under dry conditions</data>
+      <data key="edge_outcome">92</data>
+      <data key="edge_quote">Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p3", "quote": "Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0005" source="E0002" target="E0005">
+      <data key="edge_type">achieves</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition">Under dry conditions</data>
+      <data key="edge_outcome">92</data>
+      <data key="edge_quote">Under dry conditions, AlphaScan achieves 92 on PurityScore.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p4", "quote": "Under dry conditions, AlphaScan achieves 92 on PurityScore.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0006" source="E0002" target="E0007">
+      <data key="edge_type">supports</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "source_id": "S1"}]</data>
+    </edge>
+    <edge id="R0007" source="E0010" target="E0009">
+      <data key="edge_type">uses</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">AlphaScan uses BlueFoam.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p2", "quote": "AlphaScan uses BlueFoam.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="R0008" source="E0010" target="E0012">
+      <data key="edge_type">measures</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition">Under humid conditions</data>
+      <data key="edge_outcome" />
+      <data key="edge_quote">Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p2", "quote": "Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="R0009" source="E0010" target="E0013">
+      <data key="edge_type">compares</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">AlphaScan compares BaseScan on PurityScore.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p3", "quote": "AlphaScan compares BaseScan on PurityScore.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="R0010" source="E0010" target="E0013">
+      <data key="edge_type">outperforms</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition">Under humid conditions</data>
+      <data key="edge_outcome">84</data>
+      <data key="edge_quote">Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p3", "quote": "Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="R0011" source="E0010" target="E0012">
+      <data key="edge_type">achieves</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition">Under humid conditions</data>
+      <data key="edge_outcome">84</data>
+      <data key="edge_quote">Under humid conditions, AlphaScan achieves 84 on PurityScore.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p4", "quote": "Under humid conditions, AlphaScan achieves 84 on PurityScore.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="R0012" source="E0010" target="E0014">
+      <data key="edge_type">contradicts</data>
+      <data key="edge_direction">directed</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">direct</data>
+      <data key="edge_evidence">[{"paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0001" source="E0002" target="E0010" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0002", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0010", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0002" source="E0003" target="E0011" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0003", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0011", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0003" source="E0004" target="E0009" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0004", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0009", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0004" source="E0005" target="E0012" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0005", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0012", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0005" source="E0006" target="E0013" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0006", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0013", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+    <edge id="SC0006" source="E0007" target="E0014" directed="false">
+      <data key="edge_type">same_concept</data>
+      <data key="edge_direction">undirected</data>
+      <data key="edge_condition" />
+      <data key="edge_outcome" />
+      <data key="edge_quote">We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.</data>
+      <data key="edge_strength">qualified</data>
+      <data key="edge_evidence">[{"node_id": "E0007", "paragraph_id": "s1p4", "quote": "We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S1"}, {"node_id": "E0014", "paragraph_id": "s2p4", "quote": "In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.", "role": "terminology_match", "source_id": "S2"}]</data>
+    </edge>
+  </graph>
+</graphml>

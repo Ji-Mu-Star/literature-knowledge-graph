@@ -1,0 +1,26 @@
+{
+  "manifest_version": "1.0",
+  "label": "SYNTHETIC EXAMPLE — no real DOI or paper claim",
+  "sources": [
+    {
+      "source_id": "S1",
+      "doi": null,
+      "doi_status": "not_provided",
+      "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection A",
+      "authors": ["Synthetic Author A"],
+      "hash": "sha256:e26511f59f83fabe5e017a6efb3ffd4e6ecb89e070cf61f7d475aa48dbe10b07",
+      "hash_scope": "primary-material.json file bytes",
+      "license": "CC0-1.0"
+    },
+    {
+      "source_id": "S2",
+      "doi": null,
+      "doi_status": "not_provided",
+      "title": "SYNTHETIC EXAMPLE: AlphaScan in Fabricated Collection B",
+      "authors": ["Synthetic Author B"],
+      "hash": "sha256:9104265e6815d6dabc05b343579ba0f809be521f922af1cb377e4da536b3ca27",
+      "hash_scope": "secondary-material.json file bytes",
+      "license": "CC0-1.0"
+    }
+  ]
+}

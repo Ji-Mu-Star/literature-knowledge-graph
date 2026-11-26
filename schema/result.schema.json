@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "result.schema.json",
+  "title": "Honest evidence graph run result",
+  "type": "object",
+  "required": ["case_id", "status", "status_reason", "answer", "graph_files", "queries", "evidence", "uncertainty", "merge_log", "conflicts", "change_record", "provenance", "run_info"],
+  "properties": {
+    "case_id": {"type": ["string", "null"]},
+    "status": {"enum": ["success", "partial", "uncertain", "refused"]},
+    "status_reason": {"type": ["string", "null"]},
+    "answer": {"type": ["object", "string", "null"]},
+    "graph_files": {"type": "object"},
+    "query_file": {"type": "string"},
+    "queries": {"type": "array"},
+    "evidence": {"type": "array"},
+    "uncertainty": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item", "kind", "detail"],
+        "properties": {
+          "item": {"type": "string"},
+          "kind": {"enum": ["not_reported", "ambiguous", "source_conflict"]},
+          "detail": {"type": "string"}
+        }
+      }
+    },
+    "merge_log": {"type": ["array", "object", "null"]},
+    "conflicts": {"type": "array"},
+    "change_record": {"type": ["object", "null"]},
+    "provenance": {"type": ["object", "null"]},
+    "run_info": {
+      "type": ["object", "null"],
+      "required": ["steps_completed", "issues"],
+      "properties": {
+        "steps_completed": {"type": "array"},
+        "issues": {"type": "array"}
+      }
+    }
+  }
+}

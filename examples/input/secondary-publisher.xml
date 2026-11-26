@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article source_id="S2">
+  <front>
+    <article-meta>
+      <article-title>SYNTHETIC EXAMPLE — publisher representation for S2 only</article-title>
+    </article-meta>
+  </front>
+  <body>
+    <p id="s2p1">SYNTHETIC EXAMPLE. Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting. The material BlueFoam (BF) is evaluated.</p>
+    <p id="s2p2">SYNTHETIC EXAMPLE. AlphaScan uses BlueFoam. Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam.</p>
+    <p id="s2p3">SYNTHETIC EXAMPLE. The baseline method BaseScan is the comparator. AlphaScan compares BaseScan on PurityScore. Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84.</p>
+    <p id="s2p4">SYNTHETIC EXAMPLE. Under humid conditions, AlphaScan achieves 84 on PurityScore. In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting.</p>
+  </body>
+</article>

@@ -1,0 +1,27 @@
+{
+  "material_version": "1.0",
+  "label": "SYNTHETIC EXAMPLE",
+  "sources": [
+    {
+      "source_id": "S1",
+      "metadata_file": "primary-material.json",
+      "paragraphs": [
+        {"paragraph_id": "s1p1", "section": "Example", "text": "SYNTHETIC EXAMPLE. Researcher AdaExample introduces the method AlphaScan for the task FoamSorting. AlphaScan is also called AS."},
+        {"paragraph_id": "s1p2", "section": "Example", "text": "SYNTHETIC EXAMPLE. The material BlueFoam (BF) is studied. AlphaScan uses BlueFoam. AlphaScan measures the metric PurityScore on BlueFoam."},
+        {"paragraph_id": "s1p3", "section": "Example", "text": "SYNTHETIC EXAMPLE. The baseline method BaseScan is used only as a comparator. AlphaScan compares BaseScan on PurityScore. Under dry conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 92."},
+        {"paragraph_id": "s1p4", "section": "Example", "text": "SYNTHETIC EXAMPLE. Under dry conditions, AlphaScan achieves 92 on PurityScore. We conclude that AlphaScan supports the conclusion StableSorting for FoamSorting."}
+      ]
+    },
+    {
+      "source_id": "S2",
+      "metadata_file": "secondary-material.json",
+      "publisher_file": "secondary-publisher.xml",
+      "paragraphs": [
+        {"paragraph_id": "s2p1", "section": "Example", "text": "SYNTHETIC EXAMPLE. Researcher BeaExample evaluates the method AlphaScan, also called AS, for the task FoamSorting. The material BlueFoam (BF) is evaluated."},
+        {"paragraph_id": "s2p2", "section": "Example", "text": "SYNTHETIC EXAMPLE. AlphaScan uses BlueFoam. Under humid conditions, AlphaScan measures the metric PurityScore on BlueFoam."},
+        {"paragraph_id": "s2p3", "section": "Example", "text": "SYNTHETIC EXAMPLE. The baseline method BaseScan is used only as a comparator. AlphaScan compares BaseScan on PurityScore. Under humid conditions, AlphaScan outperforms BaseScan on PurityScore with a score of 84."},
+        {"paragraph_id": "s2p4", "section": "Example", "text": "SYNTHETIC EXAMPLE. Under humid conditions, AlphaScan achieves 84 on PurityScore. In this fabricated scenario, AlphaScan contradicts the conclusion StableSorting for FoamSorting."}
+      ]
+    }
+  ]
+}

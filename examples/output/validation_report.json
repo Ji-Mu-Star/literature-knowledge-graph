@@ -1,0 +1,111 @@
+{
+  "case_id": "synthetic-two-paper-evidence-v1",
+  "checks": [
+    {
+      "check": "unique_node_ids",
+      "details": {
+        "node_count": 14
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "alias_of_references",
+      "details": {
+        "alias_count": 4
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "node_schema_and_quotes",
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "unique_edge_ids",
+      "details": {
+        "edge_count": 18
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "edge_schema_quotes_and_references",
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "graphml_xml_and_ids",
+      "details": null,
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "result_schema_and_output_contract",
+      "details": {
+        "required_fields": [
+          "answer",
+          "case_id",
+          "change_record",
+          "conflicts",
+          "evidence",
+          "graph_files",
+          "merge_log",
+          "provenance",
+          "queries",
+          "run_info",
+          "status",
+          "status_reason",
+          "uncertainty"
+        ],
+        "status": "partial"
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "three_plus_one_queries",
+      "details": {
+        "no_result": 1,
+        "successful": 3
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "incremental_record",
+      "details": null,
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "model_call_budget_accounting",
+      "details": {
+        "counts": {
+          "align": 0,
+          "entity": 0,
+          "relation": 0,
+          "summary": 0
+        },
+        "over_budget": false,
+        "total": 0
+      },
+      "error_count": 0,
+      "status": "passed"
+    },
+    {
+      "check": "idempotent_no_current_time",
+      "details": null,
+      "error_count": 0,
+      "status": "passed"
+    }
+  ],
+  "error_count": 0,
+  "errors": [],
+  "status": "complete",
+  "summary": {
+    "failed_checks": 0,
+    "passed_checks": 11
+  }
+}

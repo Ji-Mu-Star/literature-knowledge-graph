@@ -1,0 +1,6 @@
+{
+  "case_id": "synthetic-two-paper-evidence-v1",
+  "synthetic": true,
+  "label": "SYNTHETIC EXAMPLE — not real literature",
+  "description": "A fully fabricated two-source example for deterministic pipeline testing."
+}

@@ -1,0 +1,2 @@
+PENDING_USER_PROVIDED_GITHUB_URL
+本次仅完成本地开发，未提交或发布。若以后需要提交，请在第一行替换为真实公开 GitHub 链接，并用未登录浏览器验证可访问。
